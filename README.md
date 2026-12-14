@@ -102,6 +102,3 @@ This section visualises the mesh network and demonstrates graph traversal algori
     *   Click Search Tree. The API uses a custom Binary Search Tree to instantly retrieve only the telemetry records within that timeframe, rather than iterating through the entire database.
 
 ---
-
-## References
-All references and AI declaration can be found in the Doc submitted on ARC
