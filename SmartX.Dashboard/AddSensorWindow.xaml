@@ -1,0 +1,212 @@
+﻿<Window x:Class="SmartX.Dashboard.AddSensorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Register New Sensor" Height="550" Width="550"
+        WindowStartupLocation="CenterOwner"
+        Background="{StaticResource WindowBackground}"
+        ResizeMode="NoResize">
+
+    <Window.Resources>
+        <Style TargetType="ComboBoxItem">
+            <Setter Property="Background" Value="{StaticResource CardBackground}"/>
+            <Setter Property="Foreground" Value="{StaticResource TextPrimary}"/>
+            <Setter Property="Padding" Value="10"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ComboBoxItem">
+                        <Border x:Name="ItemBorder" Background="{TemplateBinding Background}" Padding="{TemplateBinding Padding}">
+                            <ContentPresenter TextElement.Foreground="{TemplateBinding Foreground}" />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsHighlighted" Value="True">
+                                <Setter TargetName="ItemBorder" Property="Background" Value="{StaticResource AccentColor}"/>
+                                <Setter Property="Foreground" Value="White"/>
+                            </Trigger>
+                            <Trigger Property="IsSelected" Value="True">
+                                <Setter TargetName="ItemBorder" Property="Background" Value="{StaticResource AccentHover}"/>
+                                <Setter Property="Foreground" Value="White"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style TargetType="ComboBox">
+            <Setter Property="Background" Value="{StaticResource CardBackground}"/>
+            <Setter Property="Foreground" Value="{StaticResource TextPrimary}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource BorderColor}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Padding" Value="10,8"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ComboBox">
+                        <Grid>
+                            <Border x:Name="MainBorder" 
+                                    Background="{TemplateBinding Background}" 
+                                    BorderBrush="{TemplateBinding BorderBrush}" 
+                                    BorderThickness="{TemplateBinding BorderThickness}" 
+                                    CornerRadius="4">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="20"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <ContentPresenter Grid.Column="0" 
+                                                      Margin="{TemplateBinding Padding}" 
+                                                      Content="{TemplateBinding SelectionBoxItem}" 
+                                                      ContentTemplate="{TemplateBinding SelectionBoxItemTemplate}" 
+                                                      TextElement.Foreground="{TemplateBinding Foreground}" 
+                                                      VerticalAlignment="Center"/>
+
+                                    <Path Grid.Column="1" 
+                                          Fill="{StaticResource TextSecondary}" 
+                                          HorizontalAlignment="Center" 
+                                          VerticalAlignment="Center" 
+                                          Data="M 0 0 L 4 4 L 8 0 Z"/>
+                                </Grid>
+                            </Border>
+
+                            <ToggleButton Background="Transparent" 
+                                          BorderThickness="0" 
+                                          IsChecked="{Binding IsDropDownOpen, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}" 
+                                          ClickMode="Press" 
+                                          Focusable="False">
+                                <ToggleButton.Template>
+                                    <ControlTemplate TargetType="ToggleButton">
+                                        <Border Background="Transparent"/>
+                                    </ControlTemplate>
+                                </ToggleButton.Template>
+                            </ToggleButton>
+
+                            <Popup x:Name="PART_Popup" 
+                                   AllowsTransparency="True" 
+                                   Placement="Bottom" 
+                                   IsOpen="{TemplateBinding IsDropDownOpen}" 
+                                   PopupAnimation="Slide">
+                                <Border Background="{StaticResource CardBackground}" 
+                                        BorderBrush="{StaticResource BorderColor}" 
+                                        BorderThickness="1" 
+                                        CornerRadius="4" 
+                                        MinWidth="{TemplateBinding ActualWidth}" 
+                                        MaxHeight="{TemplateBinding MaxDropDownHeight}">
+                                    <ScrollViewer SnapsToDevicePixels="True">
+                                        <ItemsPresenter KeyboardNavigation.DirectionalNavigation="Contained" />
+                                    </ScrollViewer>
+                                </Border>
+                            </Popup>
+                        </Grid>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="MainBorder" Property="Background" Value="{StaticResource BorderColor}"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter Property="Opacity" Value="0.5"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Register New Sensor" FontSize="24" FontWeight="Bold" 
+                   Foreground="{StaticResource TextPrimary}" Margin="0,0,0,24"/>
+
+        <StackPanel Grid.Row="1" Margin="0,0,0,16">
+            <TextBlock Text="MAC Address / Unique Identifier" Foreground="{StaticResource TextSecondary}" FontSize="12" Margin="0,0,0,4"/>
+            <TextBox x:Name="MacAddressBox" Padding="10" FontSize="14"
+                     Background="{StaticResource CardBackground}" 
+                     Foreground="{StaticResource TextPrimary}"
+                     BorderBrush="{StaticResource BorderColor}" BorderThickness="1"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Margin="0,0,0,16">
+            <TextBlock Text="Deployment Location" Foreground="{StaticResource TextSecondary}" FontSize="12" Margin="0,0,0,4"/>
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <ComboBox x:Name="FacilityBox" Grid.Column="0" Margin="0,0,8,0" Padding="10" FontSize="14"
+                          Background="{StaticResource CardBackground}" Foreground="{StaticResource TextPrimary}"
+                          BorderBrush="{StaticResource BorderColor}" BorderThickness="1">
+                    <ComboBoxItem Content="Facility A" IsSelected="True"/>
+                    <ComboBoxItem Content="Facility B"/>
+                    <ComboBoxItem Content="Facility C"/>
+                </ComboBox>
+
+                <ComboBox x:Name="ZoneBox" Grid.Column="1" Margin="4,0,4,0" Padding="10" FontSize="14"
+                          Background="{StaticResource CardBackground}" Foreground="{StaticResource TextPrimary}"
+                          BorderBrush="{StaticResource BorderColor}" BorderThickness="1">
+                    <ComboBoxItem Content="Zone 1" IsSelected="True"/>
+                    <ComboBoxItem Content="Zone 2"/>
+                    <ComboBoxItem Content="Zone 3"/>
+                    <ComboBoxItem Content="(None)"/>
+                </ComboBox>
+
+                <ComboBox x:Name="SubZoneBox" Grid.Column="2" Margin="8,0,0,0" Padding="10" FontSize="14"
+                          Background="{StaticResource CardBackground}" Foreground="{StaticResource TextPrimary}"
+                          BorderBrush="{StaticResource BorderColor}" BorderThickness="1">
+                    <ComboBoxItem Content="Sub-Zone X" IsSelected="True"/>
+                    <ComboBoxItem Content="Sub-Zone Y"/>
+                    <ComboBoxItem Content="Sub-Zone Z"/>
+                    <ComboBoxItem Content="(None)"/>
+                </ComboBox>
+            </Grid>
+        </StackPanel>
+
+        <StackPanel Grid.Row="3" Margin="0,0,0,16">
+            <TextBlock Text="Sensor Category" Foreground="{StaticResource TextSecondary}" FontSize="12" Margin="0,0,0,4"/>
+            <ComboBox x:Name="CategoryBox" Padding="10" FontSize="14"
+                      Background="{StaticResource CardBackground}" 
+                      Foreground="{StaticResource TextPrimary}"
+                      BorderBrush="{StaticResource BorderColor}" BorderThickness="1">
+                <ComboBoxItem Content="Environmental" IsSelected="True"/>
+                <ComboBoxItem Content="Power Consumption"/>
+                <ComboBoxItem Content="Actuator"/>
+            </ComboBox>
+        </StackPanel>
+
+        <StackPanel Grid.Row="4" Margin="0,0,0,24">
+            <TextBlock Text="Attach Configuration / Log File (Optional)" Foreground="{StaticResource TextSecondary}" FontSize="12" Margin="0,0,0,4"/>
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBox x:Name="FilePathBox" Grid.Column="0" Padding="10" FontSize="14" IsReadOnly="True"
+                         Background="{StaticResource CardBackground}" 
+                         Foreground="{StaticResource TextPrimary}"
+                         BorderBrush="{StaticResource BorderColor}" BorderThickness="1" Margin="0,0,10,0"/>
+
+                <Button Grid.Column="1" Content="Browse..." Style="{StaticResource PrimaryButton}" 
+                        Background="{StaticResource AccentHover}" Click="BrowseFile_Click"/>
+            </Grid>
+        </StackPanel>
+
+        <StackPanel Grid.Row="6" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Cancel" Style="{StaticResource PrimaryButton}" 
+                    Background="{StaticResource DisabledBackground}" 
+                    Foreground="{StaticResource TextPrimary}"
+                    Margin="0,0,12,0" Click="Cancel_Click"/>
+            <Button Content="Save Sensor" Style="{StaticResource PrimaryButton}" Click="Save_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

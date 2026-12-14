@@ -1,0 +1,7 @@
+schema: "classroom50/repo-config/v1"
+classroom: "prog7312-2026"
+assignment: "prog7312-part-2"
+owner:
+  username: "OockCuan"
+  id: 163313243
+  accepted_at: "2026-09-17T09:38:37Z"

@@ -1,0 +1,9 @@
+AA:BB:CC:00:00:01,Sub-Zone A -> Zone 1 -> Facility A,Environmental
+AA:BB:CC:00:00:02,Sub-Zone B -> Zone 1 -> Facility A,Power Consumption
+AA:BB:CC:00:00:03,Zone 2 -> Facility A,Actuator
+AA:BB:CC:00:00:04,Sub-Zone C -> Zone 1 -> Facility B,Environmental
+AA:BB:CC:00:00:05,Zone 2 -> Facility B,Power Consumption
+AA:BB:CC:00:00:06,Zone 3 -> Facility C,Actuator
+AA:BB:CC:00:00:07,Sub-Zone D -> Zone 1 -> Facility C,Environmental
+AA:BB:CC:00:00:08,Zone 2 -> Facility C,Power Consumption
+AA:BB:CC:00:00:09,Zone 4 -> Facility B,Actuator

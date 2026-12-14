@@ -1,0 +1,281 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2FC033E8-F118-24ED-0DDC-C7AEE228B8D8}|SmartX.Api\\SmartX.Api.csproj|c:\\users\\emeris\\desktop\\git dontbreak\\prog7312-2026-poe-summative-exam-oockcuan\\smartx.api\\services\\meshtopologyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FC033E8-F118-24ED-0DDC-C7AEE228B8D8}|SmartX.Api\\SmartX.Api.csproj|solutionrelative:smartx.api\\services\\meshtopologyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FC033E8-F118-24ED-0DDC-C7AEE228B8D8}|SmartX.Api\\SmartX.Api.csproj|c:\\users\\emeris\\desktop\\git dontbreak\\prog7312-2026-poe-summative-exam-oockcuan\\smartx.api\\datastructures\\customtelemetrytree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FC033E8-F118-24ED-0DDC-C7AEE228B8D8}|SmartX.Api\\SmartX.Api.csproj|solutionrelative:smartx.api\\datastructures\\customtelemetrytree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FC033E8-F118-24ED-0DDC-C7AEE228B8D8}|SmartX.Api\\SmartX.Api.csproj|c:\\users\\emeris\\desktop\\git dontbreak\\prog7312-2026-poe-summative-exam-oockcuan\\smartx.api\\controllers\\topologycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FC033E8-F118-24ED-0DDC-C7AEE228B8D8}|SmartX.Api\\SmartX.Api.csproj|solutionrelative:smartx.api\\controllers\\topologycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBDBC294-821A-4C05-A7F7-154BDB117425}|SmartX.Dashboard\\SmartX.Dashboard.csproj|c:\\users\\emeris\\desktop\\git dontbreak\\prog7312-2026-poe-summative-exam-oockcuan\\smartx.dashboard\\topologyview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBDBC294-821A-4C05-A7F7-154BDB117425}|SmartX.Dashboard\\SmartX.Dashboard.csproj|solutionrelative:smartx.dashboard\\topologyview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FC033E8-F118-24ED-0DDC-C7AEE228B8D8}|SmartX.Api\\SmartX.Api.csproj|c:\\users\\emeris\\desktop\\git dontbreak\\prog7312-2026-poe-summative-exam-oockcuan\\smartx.api\\controllers\\predictivecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FC033E8-F118-24ED-0DDC-C7AEE228B8D8}|SmartX.Api\\SmartX.Api.csproj|solutionrelative:smartx.api\\controllers\\predictivecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBDBC294-821A-4C05-A7F7-154BDB117425}|SmartX.Dashboard\\SmartX.Dashboard.csproj|c:\\users\\emeris\\desktop\\git dontbreak\\prog7312-2026-poe-summative-exam-oockcuan\\smartx.dashboard\\models\\meshgraphmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBDBC294-821A-4C05-A7F7-154BDB117425}|SmartX.Dashboard\\SmartX.Dashboard.csproj|solutionrelative:smartx.dashboard\\models\\meshgraphmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBDBC294-821A-4C05-A7F7-154BDB117425}|SmartX.Dashboard\\SmartX.Dashboard.csproj|c:\\users\\emeris\\desktop\\git dontbreak\\prog7312-2026-poe-summative-exam-oockcuan\\smartx.dashboard\\topologyview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CBDBC294-821A-4C05-A7F7-154BDB117425}|SmartX.Dashboard\\SmartX.Dashboard.csproj|solutionrelative:smartx.dashboard\\topologyview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBDBC294-821A-4C05-A7F7-154BDB117425}|SmartX.Dashboard\\SmartX.Dashboard.csproj|c:\\users\\emeris\\desktop\\git dontbreak\\prog7312-2026-poe-summative-exam-oockcuan\\smartx.dashboard\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CBDBC294-821A-4C05-A7F7-154BDB117425}|SmartX.Dashboard\\SmartX.Dashboard.csproj|solutionrelative:smartx.dashboard\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FC033E8-F118-24ED-0DDC-C7AEE228B8D8}|SmartX.Api\\SmartX.Api.csproj|c:\\users\\emeris\\desktop\\git dontbreak\\prog7312-2026-poe-summative-exam-oockcuan\\smartx.api\\services\\telemetryprocessorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FC033E8-F118-24ED-0DDC-C7AEE228B8D8}|SmartX.Api\\SmartX.Api.csproj|solutionrelative:smartx.api\\services\\telemetryprocessorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBDBC294-821A-4C05-A7F7-154BDB117425}|SmartX.Dashboard\\SmartX.Dashboard.csproj|c:\\users\\emeris\\desktop\\git dontbreak\\prog7312-2026-poe-summative-exam-oockcuan\\smartx.dashboard\\workspaceview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBDBC294-821A-4C05-A7F7-154BDB117425}|SmartX.Dashboard\\SmartX.Dashboard.csproj|solutionrelative:smartx.dashboard\\workspaceview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBDBC294-821A-4C05-A7F7-154BDB117425}|SmartX.Dashboard\\SmartX.Dashboard.csproj|c:\\users\\emeris\\desktop\\git dontbreak\\prog7312-2026-poe-summative-exam-oockcuan\\smartx.dashboard\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBDBC294-821A-4C05-A7F7-154BDB117425}|SmartX.Dashboard\\SmartX.Dashboard.csproj|solutionrelative:smartx.dashboard\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBDBC294-821A-4C05-A7F7-154BDB117425}|SmartX.Dashboard\\SmartX.Dashboard.csproj|c:\\users\\emeris\\desktop\\git dontbreak\\prog7312-2026-poe-summative-exam-oockcuan\\smartx.dashboard\\smartx.dashboard.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CBDBC294-821A-4C05-A7F7-154BDB117425}|SmartX.Dashboard\\SmartX.Dashboard.csproj|solutionrelative:smartx.dashboard\\smartx.dashboard.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBDBC294-821A-4C05-A7F7-154BDB117425}|SmartX.Dashboard\\SmartX.Dashboard.csproj|c:\\users\\emeris\\desktop\\git dontbreak\\prog7312-2026-poe-summative-exam-oockcuan\\smartx.dashboard\\commandstreamview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBDBC294-821A-4C05-A7F7-154BDB117425}|SmartX.Dashboard\\SmartX.Dashboard.csproj|solutionrelative:smartx.dashboard\\commandstreamview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBDBC294-821A-4C05-A7F7-154BDB117425}|SmartX.Dashboard\\SmartX.Dashboard.csproj|c:\\users\\emeris\\desktop\\git dontbreak\\prog7312-2026-poe-summative-exam-oockcuan\\smartx.dashboard\\addsensorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBDBC294-821A-4C05-A7F7-154BDB117425}|SmartX.Dashboard\\SmartX.Dashboard.csproj|solutionrelative:smartx.dashboard\\addsensorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FC033E8-F118-24ED-0DDC-C7AEE228B8D8}|SmartX.Api\\SmartX.Api.csproj|c:\\users\\emeris\\desktop\\git dontbreak\\prog7312-2026-poe-summative-exam-oockcuan\\smartx.api\\services\\predictiveengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FC033E8-F118-24ED-0DDC-C7AEE228B8D8}|SmartX.Api\\SmartX.Api.csproj|solutionrelative:smartx.api\\services\\predictiveengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FC033E8-F118-24ED-0DDC-C7AEE228B8D8}|SmartX.Api\\SmartX.Api.csproj|c:\\users\\emeris\\desktop\\git dontbreak\\prog7312-2026-poe-summative-exam-oockcuan\\smartx.api\\services\\devicestatemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FC033E8-F118-24ED-0DDC-C7AEE228B8D8}|SmartX.Api\\SmartX.Api.csproj|solutionrelative:smartx.api\\services\\devicestatemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MeshTopologyService.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Api\\Services\\MeshTopologyService.cs",
+              "RelativeDocumentMoniker": "SmartX.Api\\Services\\MeshTopologyService.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Api\\Services\\MeshTopologyService.cs",
+              "RelativeToolTip": "SmartX.Api\\Services\\MeshTopologyService.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAADwv7EAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T12:31:37.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomTelemetryTree.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Api\\DataStructures\\CustomTelemetryTree.cs",
+              "RelativeDocumentMoniker": "SmartX.Api\\DataStructures\\CustomTelemetryTree.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Api\\DataStructures\\CustomTelemetryTree.cs",
+              "RelativeToolTip": "SmartX.Api\\DataStructures\\CustomTelemetryTree.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAwEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T12:25:40.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TopologyView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Dashboard\\TopologyView.xaml.cs",
+              "RelativeDocumentMoniker": "SmartX.Dashboard\\TopologyView.xaml.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Dashboard\\TopologyView.xaml.cs",
+              "RelativeToolTip": "SmartX.Dashboard\\TopologyView.xaml.cs",
+              "ViewState": "AgIAANcAAAAAAAAAAADwv/QAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T14:23:52.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TopologyController.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Api\\Controllers\\TopologyController.cs",
+              "RelativeDocumentMoniker": "SmartX.Api\\Controllers\\TopologyController.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Api\\Controllers\\TopologyController.cs",
+              "RelativeToolTip": "SmartX.Api\\Controllers\\TopologyController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwB8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T12:35:32.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MeshGraphModels.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Dashboard\\Models\\MeshGraphModels.cs",
+              "RelativeDocumentMoniker": "SmartX.Dashboard\\Models\\MeshGraphModels.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Dashboard\\Models\\MeshGraphModels.cs",
+              "RelativeToolTip": "SmartX.Dashboard\\Models\\MeshGraphModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T14:10:22.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Dashboard\\App.xaml",
+              "RelativeDocumentMoniker": "SmartX.Dashboard\\App.xaml",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Dashboard\\App.xaml",
+              "RelativeToolTip": "SmartX.Dashboard\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-11T14:28:25.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WorkspaceView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Dashboard\\WorkspaceView.xaml.cs",
+              "RelativeDocumentMoniker": "SmartX.Dashboard\\WorkspaceView.xaml.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Dashboard\\WorkspaceView.xaml.cs",
+              "RelativeToolTip": "SmartX.Dashboard\\WorkspaceView.xaml.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAgwL8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T11:39:52.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PredictiveController.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Api\\Controllers\\PredictiveController.cs",
+              "RelativeDocumentMoniker": "SmartX.Api\\Controllers\\PredictiveController.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Api\\Controllers\\PredictiveController.cs",
+              "RelativeToolTip": "SmartX.Api\\Controllers\\PredictiveController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T11:43:59.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TopologyView.xaml",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Dashboard\\TopologyView.xaml",
+              "RelativeDocumentMoniker": "SmartX.Dashboard\\TopologyView.xaml",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Dashboard\\TopologyView.xaml",
+              "RelativeToolTip": "SmartX.Dashboard\\TopologyView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-11T14:23:54.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CommandStreamView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Dashboard\\CommandStreamView.xaml.cs",
+              "RelativeDocumentMoniker": "SmartX.Dashboard\\CommandStreamView.xaml.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Dashboard\\CommandStreamView.xaml.cs",
+              "RelativeToolTip": "SmartX.Dashboard\\CommandStreamView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T11:57:05.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TelemetryProcessorService.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Api\\Services\\TelemetryProcessorService.cs",
+              "RelativeDocumentMoniker": "SmartX.Api\\Services\\TelemetryProcessorService.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Api\\Services\\TelemetryProcessorService.cs",
+              "RelativeToolTip": "SmartX.Api\\Services\\TelemetryProcessorService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T11:35:30.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Dashboard\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "SmartX.Dashboard\\Services\\ApiService.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Dashboard\\Services\\ApiService.cs",
+              "RelativeToolTip": "SmartX.Dashboard\\Services\\ApiService.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAQwJYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T12:59:38.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SmartX.Dashboard.csproj",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Dashboard\\SmartX.Dashboard.csproj",
+              "RelativeDocumentMoniker": "SmartX.Dashboard\\SmartX.Dashboard.csproj",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Dashboard\\SmartX.Dashboard.csproj",
+              "RelativeToolTip": "SmartX.Dashboard\\SmartX.Dashboard.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-11T14:06:58.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddSensorWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Dashboard\\AddSensorWindow.xaml.cs",
+              "RelativeDocumentMoniker": "SmartX.Dashboard\\AddSensorWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Dashboard\\AddSensorWindow.xaml.cs",
+              "RelativeToolTip": "SmartX.Dashboard\\AddSensorWindow.xaml.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAAG8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T11:38:26.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PredictiveEngine.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Api\\Services\\PredictiveEngine.cs",
+              "RelativeDocumentMoniker": "SmartX.Api\\Services\\PredictiveEngine.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Api\\Services\\PredictiveEngine.cs",
+              "RelativeToolTip": "SmartX.Api\\Services\\PredictiveEngine.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAAEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T11:36:37.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DeviceStateManager.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Api\\Services\\DeviceStateManager.cs",
+              "RelativeDocumentMoniker": "SmartX.Api\\Services\\DeviceStateManager.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\Git DontBreak\\prog7312-2026-poe-summative-exam-oockcuan\\SmartX.Api\\Services\\DeviceStateManager.cs",
+              "RelativeToolTip": "SmartX.Api\\Services\\DeviceStateManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T11:36:07.617Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
