@@ -1,8 +1,3 @@
-# prog7312-2026-poe-summative-exam-oockcuan
----
-## Youtube Demo Video
-https://youtu.be/IyHGPBkUaRs
----
 ## Smart-X IoT
 
 This Solution works as an IoT sensor/device manager. It allows IoT sensor registration and tracking for seeded sensor data. 
